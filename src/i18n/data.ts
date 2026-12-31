@@ -1,3 +1,4 @@
+import axlForge from '../assets/axl-forge.png';
 import blogApp from '../assets/blog-app.png';
 import movieApp from '../assets/movie-app.png';
 import personalBlog from '../assets/personal-blog.png';
@@ -5,6 +6,15 @@ import usdTracker from '../assets/usd-tracker.png';
 
 export const PROJECTS = {
   es: [
+    {
+      title: "AXL Forge - Tienda de Hardware",
+      description:
+        "Tienda online de hardware que cubre el recorrido completo de una compra: catálogo con filtros y variantes, carrito, cuentas de usuario con Clerk y pagos de prueba con Mercado Pago, que se confirman mediante un webhook firmado. Incluye un armador de PC que filtra los componentes por socket y tipo de memoria, y un panel de administración para gestionar productos, stock y órdenes. La hice con Next.js, Prisma y PostgreSQL.",
+      imageSrc: axlForge,
+      linkPage: "https://axl-forge.vercel.app/",
+      linkGithub: "https://github.com/AxelSparta/e-commerce",
+      tags: ["Nextjs", "Tailwind", "TypeScript", "Prisma", "PostgreSQL", "Mercado Pago"],
+    },
     {
       title: "Plataforma de Blogs",
       description:
@@ -43,6 +53,15 @@ export const PROJECTS = {
     },
   ],
   en: [
+    {
+      title: "AXL Forge - Hardware Store",
+      description:
+        "An online hardware store that covers the entire purchase flow: a catalog with filters and variants, a cart, user accounts with Clerk, and test payments through Mercado Pago, confirmed by a signed webhook. It includes a PC builder that filters components by socket and memory type, and an admin dashboard for managing products, stock, and orders. I built it with Next.js, Prisma, and PostgreSQL.",
+      imageSrc: axlForge,
+      linkPage: "https://axl-forge.vercel.app/",
+      linkGithub: "https://github.com/AxelSparta/e-commerce",
+      tags: ["Nextjs", "Tailwind", "TypeScript", "Prisma", "PostgreSQL", "Mercado Pago"],
+    },
     {
       title: "Blog Platform",
       description:
