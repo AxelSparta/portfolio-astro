@@ -18,7 +18,7 @@ export const PROJECTS = {
     {
       title: "Plataforma de Blogs",
       description:
-        "Este fue mi proyecto más ambicioso hasta el momento. Quería construir algo real de punta a punta: autenticación completa con JWT, un editor de texto enriquecido, gestión de imágenes con Cloudinary y un sistema de categorías. Usé Turborepo para organizar el código en una arquitectura monorepo, separando el frontend en Next.js del backend en Node.js y Express. Aprendí mucho sobre cómo escalar una aplicación y mantener el código organizado cuando crece.",
+        "Quería construir algo real de punta a punta: autenticación completa con JWT, un editor de texto enriquecido, gestión de imágenes con Cloudinary y un sistema de categorías. Usé Turborepo para organizar el código en una arquitectura monorepo, separando el frontend en Next.js del backend en Node.js y Express. Aprendí mucho sobre cómo escalar una aplicación y mantener el código organizado cuando crece.",
       imageSrc: blogApp,
       linkPage: "https://blog-app-sparta.vercel.app/",
       linkGithub: "https://github.com/AxelSparta/blog-app",
@@ -65,7 +65,7 @@ export const PROJECTS = {
     {
       title: "Blog Platform",
       description:
-        "This was my most ambitious project so far. I wanted to build something real end-to-end: full JWT authentication, a rich text editor, image management with Cloudinary, and a category system. I used Turborepo to organize the codebase as a monorepo, separating the Next.js frontend from the Node.js/Express backend. It taught me a lot about how to scale an application and keep code organized as it grows.",
+        "I wanted to build something real end-to-end: full JWT authentication, a rich text editor, image management with Cloudinary, and a category system. I used Turborepo to organize the codebase as a monorepo, separating the Next.js frontend from the Node.js/Express backend. It taught me a lot about how to scale an application and keep code organized as it grows.",
       imageSrc: blogApp,
       linkPage: "https://blog-app-sparta.vercel.app/",
       linkGithub: "https://github.com/AxelSparta/blog-app",
