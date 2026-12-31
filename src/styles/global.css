@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "tailwind-animations";
+
+/* El tema oscuro se activa con la clase .dark en <html> (ver Header.astro) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  /* Tailwind 4 ya no pone cursor de mano en los botones */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  /* Color de placeholder que traía Tailwind 3 */
+  ::placeholder {
+    color: var(--color-gray-400);
+  }
+}

@@ -5,7 +5,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
 
-Mi portafolio personal construido con un enfoque en el rendimiento, la accesibilidad y el diseño moderno. Desarrollado con **Astro 5**, este sitio utiliza Static Site Generation (SSG) para garantizar una carga instantánea y un SEO óptimo.
+Mi portafolio personal construido con un enfoque en el rendimiento, la accesibilidad y el diseño moderno. Desarrollado con **Astro 7**, este sitio utiliza Static Site Generation (SSG) para garantizar una carga instantánea y un SEO óptimo.
 
 ## ✨ Características
 
@@ -18,8 +18,8 @@ Mi portafolio personal construido con un enfoque en el rendimiento, la accesibil
 
 ## 🛠️ Tecnologías
 
-- **Framework:** [Astro 5](https://astro.build/)
-- **Estilos:** [Tailwind CSS](https://tailwindcss.com/) con [@midudev/tailwind-animations](https://github.com/midudev/tailwind-animations)
+- **Framework:** [Astro 7](https://astro.build/)
+- **Estilos:** [Tailwind CSS 4](https://tailwindcss.com/) con [tailwind-animations](https://github.com/midudev/tailwind-animations)
 - **Tipografía:** [Onest Variable](https://fontsource.org/fonts/onest) via Fontsource
 - **Iconos:** SVGs personalizados como componentes de Astro
 - **Despliegue:** [Netlify](https://www.netlify.com/)

@@ -1,13 +1,17 @@
 import { defineConfig } from 'astro/config';
 
-import tailwind from "@astrojs/tailwind";
+import tailwindcss from "@tailwindcss/vite";
 
 import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
   site: 'https://axelsparta.netlify.app',
-  integrations: [tailwind(), sitemap()],
+  integrations: [sitemap()],
+  vite: {
+    plugins: [tailwindcss()]
+  },
+  compressHTML: true, // conserva los espacios entre elementos inline (Astro 7 usa 'jsx' por defecto y los elimina)
   i18n: {
     defaultLocale: 'es', // idioma predeterminado
     locales: ['en', 'es'], // idiomas soportados
